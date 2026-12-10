@@ -82,7 +82,12 @@ class HDFilmCehennemi : MainAPI() {
     }
 
     override suspend fun load(url: String): LoadResponse? {
-        val document = app.get(url, interceptor = cloudflareKiller).document
+        val document = try {
+            app.get(url, interceptor = cloudflareKiller).document
+        } catch (e: Exception) {
+            Log.e("HDCH", "load fail » $url » ${e.javaClass.simpleName}: ${e.message}")
+            return null
+        }
         Log.d("HDCH", "load » $url | title=${document.title()} | len=${document.html().length}")
 
         val title       = document.selectFirst("h1.section-title")?.text()?.substringBefore(" izle") ?: return null
