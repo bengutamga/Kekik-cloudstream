@@ -78,4 +78,4 @@ jobs:
           git config --local user.name "GitHub Actions"
           git add -A
           git commit --amend -m "$GITHUB_SHA derlemesi" || git commit -m "$GITHUB_SHA derlemesi"
-          git push --force origin builds
+          git push --force origin HEAD:builds
