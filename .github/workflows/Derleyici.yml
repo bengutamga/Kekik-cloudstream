@@ -1,0 +1,81 @@
+# Türkçe Eklentiler - CloudStream derleyici
+name: CloudStream Derleyici
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths-ignore:
+      - "**/*.md"
+      - "**/*.jpg"
+      - "**/*.png"
+      - "**/*.py"
+
+jobs:
+  CloudStreamDerleyici:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      ANDROID_HOME: /usr/local/lib/android/sdk
+      ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+    steps:
+      - name: "'src' Depo Kontrolü"
+        uses: actions/checkout@v4
+        with:
+          path: "src"
+
+      # builds dalı ilk seferde yoksa hata vermesin, sonraki adım oluşturur
+      - name: "'build' Depo Kontrolü"
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: "builds"
+          path: "builds"
+
+      - name: builds dalını hazırla
+        run: |
+          mkdir -p "$GITHUB_WORKSPACE/builds"
+          cd "$GITHUB_WORKSPACE/builds"
+          if [ ! -d .git ]; then
+            git init
+            git checkout -b builds
+            git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
+          fi
+
+      - name: Eski Derlemeleri Temizle
+        run: rm -f "$GITHUB_WORKSPACE"/builds/*.cs3 "$GITHUB_WORKSPACE"/builds/plugins.json
+
+      - name: JDK 21 Ayarla
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      # ubuntu-latest imajinda Android SDK hazir; setup-android yeni imajlarda kiriliyor
+      - name: Android SDK kontrol
+        run: |
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          ls "$ANDROID_HOME/platforms" || true
+
+      - name: Eklentileri Derle
+        run: |
+          cd "$GITHUB_WORKSPACE/src"
+          chmod +x gradlew
+          ./gradlew make makePluginsJson --no-daemon --console=plain
+          find . -path "*/build/*.cs3" -type f -exec cp {} "$GITHUB_WORKSPACE/builds/" \;
+          cp build/plugins.json "$GITHUB_WORKSPACE/builds/"
+
+      - name: Derlemeleri Yükle
+        run: |
+          cd "$GITHUB_WORKSPACE/builds"
+          git config --local user.email "actions@github.com"
+          git config --local user.name "GitHub Actions"
+          git add -A
+          git commit --amend -m "$GITHUB_SHA derlemesi" || git commit -m "$GITHUB_SHA derlemesi"
+          git push --force origin builds
