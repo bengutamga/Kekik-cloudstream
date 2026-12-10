@@ -51,18 +51,19 @@ subprojects {
         }
 
         compileOptions {
-            sourceCompatibility = JavaVersion.VERSION_1_8
-            targetCompatibility = JavaVersion.VERSION_1_8
+            sourceCompatibility = JavaVersion.VERSION_11
+            targetCompatibility = JavaVersion.VERSION_11
         }
 
         tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinJvmCompile> {
             compilerOptions {
-                jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_1_8)
+                jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11)
                 freeCompilerArgs.addAll(
                     listOf(
                         "-Xno-call-assertions",
                         "-Xno-param-assertions",
-                        "-Xno-receiver-assertions"
+                        "-Xno-receiver-assertions",
+                        "-Xsuppress-version-warnings"
                     )
                 )
             }
@@ -80,12 +81,12 @@ subprojects {
         // these dependencies can include any of those which are added by the app,
         // but you dont need to include any of them if you dont need them
         // https://github.com/recloudstream/cloudstream/blob/master/app/build.gradle
-        implementation(kotlin("stdlib"))                                              // Kotlin'in temel kÃ¼tÃ¼phanesi
-        implementation("com.github.Blatzar:NiceHttp:0.4.11")                          // HTTP kÃ¼tÃ¼phanesi
-        implementation("org.jsoup:jsoup:1.18.3")                                      // HTML ayrÄ±ÅŸtÄ±rÄ±cÄ±
-        implementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.16.0")   // Kotlin iÃ§in Jackson JSON kÃ¼tÃ¼phanesi
-        implementation("com.fasterxml.jackson.core:jackson-databind:2.16.0")          // JSON-nesne dÃ¶nÃ¼ÅŸtÃ¼rme kÃ¼tÃ¼phanesi
-        implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.1")      // Kotlin iÃ§in asenkron iÅŸlemler
+        implementation(kotlin("stdlib"))                                              // Kotlin'in temel kÃƒÂ¼tÃƒÂ¼phanesi
+        implementation("com.github.Blatzar:NiceHttp:0.4.11")                          // HTTP kÃƒÂ¼tÃƒÂ¼phanesi
+        implementation("org.jsoup:jsoup:1.18.3")                                      // HTML ayrÃ„Â±Ã…Å¸tÃ„Â±rÃ„Â±cÃ„Â±
+        implementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.16.0")   // Kotlin iÃƒÂ§in Jackson JSON kÃƒÂ¼tÃƒÂ¼phanesi
+        implementation("com.fasterxml.jackson.core:jackson-databind:2.16.0")          // JSON-nesne dÃƒÂ¶nÃƒÂ¼Ã…Å¸tÃƒÂ¼rme kÃƒÂ¼tÃƒÂ¼phanesi
+        implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.1")      // Kotlin iÃƒÂ§in asenkron iÃ…Å¸lemler
     }
 }
 

@@ -1,3 +1,4 @@
+@file:Suppress("DEPRECATION", "DEPRECATION_ERROR", "unused", "NAME_SHADOWING")
 package com.keyiflerolsun
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties
