@@ -1,0 +1,54 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.12/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Caught exception: Couldn't open current thread, error = 5
+Exception in thread "File watcher server" net.rubygrapefruit.platform.NativeException: Couldn't open current thread, error = 5
+	at org.gradle.fileevents.internal.AbstractNativeFileEventFunctions$NativeFileWatcher.initializeRunLoop0(Native Method)
+	at org.gradle.fileevents.internal.AbstractNativeFileEventFunctions$NativeFileWatcher.initializeRunLoop(AbstractNativeFileEventFunctions.java:25)
+	at org.gradle.fileevents.internal.AbstractFileEventFunctions$AbstractFileWatcher$1.run(AbstractFileEventFunctions.java:151)
+
+> Configure project :
+Unable to initialize metrics, ensure C:\Users\casut\.android is writable, details: C:\Users\casut\.android\analytics.settings (Erişim engellendi)
+
+> Configure project :AnimeciX
+w: Deprecated Gradle Version
+The used Gradle version (Gradle 8.12) is deprecated and will not be supported in future Kotlin Gradle Plugin releases.
+The minimum supported Gradle version will become Gradle 8.14.4 in Kotlin 2.5.0.
+
+This warning can be suppressed in 'gradle.properties':
+    kotlin.suppressGradlePluginWarnings=DeprecatedGradleVersionWarning
+Solution: Please update the Gradle version to at least Gradle 8.14.4.
+
+
+> Task :HDFilmCehennemi:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :HDFilmCehennemi:preBuild UP-TO-DATE
+> Task :HDFilmCehennemi:preDebugBuild UP-TO-DATE
+> Task :HDFilmCehennemi:generateDebugResValues UP-TO-DATE
+> Task :HDFilmCehennemi:generateDebugResources UP-TO-DATE
+> Task :HDFilmCehennemi:packageDebugResources UP-TO-DATE
+> Task :HDFilmCehennemi:parseDebugLocalResources UP-TO-DATE
+> Task :HDFilmCehennemi:generateDebugRFile UP-TO-DATE
+
+> Task :HDFilmCehennemi:compileDebugKotlin FAILED
+e: file:///E:/deepseek/denememe/kekik-repo/HDFilmCehennemi/src/main/kotlin/com/keyiflerolsun/HDFilmCehennemi.kt:23:34 Property delegate must have a 'getValue(HDFilmCehennemi, KProperty1<HDFilmCehennemi, ??? (Unknown type for type parameter T)>)' method. None of the following functions is applicable:
+fun <T> Lazy<T>.getValue(thisRef: Any?, property: KProperty<*>): T
+e: file:///E:/deepseek/denememe/kekik-repo/HDFilmCehennemi/src/main/kotlin/com/keyiflerolsun/HDFilmCehennemi.kt:23:37 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///E:/deepseek/denememe/kekik-repo/HDFilmCehennemi/src/main/kotlin/com/keyiflerolsun/HDFilmCehennemi.kt:23:37 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///E:/deepseek/denememe/kekik-repo/HDFilmCehennemi/src/main/kotlin/com/keyiflerolsun/HDFilmCehennemi.kt:23:44 Unresolved reference 'CloudflareKiller'.
+
+[Incubating] Problems report is available at: file:///E:/deepseek/denememe/kekik-repo/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':HDFilmCehennemi:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 20s
+6 actionable tasks: 1 executed, 5 up-to-date
