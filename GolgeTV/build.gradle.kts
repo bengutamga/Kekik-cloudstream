@@ -1,6 +1,7 @@
-version = 4
+version = 5
 
 cloudstream {
+    status  = 3
     authors     = listOf("usdogu", "keyiflerolsun")
     language    = "tr"
     description = "GolgeTV cloudstream eklentisidir. Sevdiğiniz yayın platformlarını ve canlı maçları burada bulabilirsiniz."

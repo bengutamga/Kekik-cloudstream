@@ -1,0 +1,574 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.12/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Caught exception: Couldn't open current thread, error = 5
+Exception in thread "File watcher server" net.rubygrapefruit.platform.NativeException: Couldn't open current thread, error = 5
+	at org.gradle.fileevents.internal.AbstractNativeFileEventFunctions$NativeFileWatcher.initializeRunLoop0(Native Method)
+	at org.gradle.fileevents.internal.AbstractNativeFileEventFunctions$NativeFileWatcher.initializeRunLoop(AbstractNativeFileEventFunctions.java:25)
+	at org.gradle.fileevents.internal.AbstractFileEventFunctions$AbstractFileWatcher$1.run(AbstractFileEventFunctions.java:151)
+
+> Configure project :
+Unable to initialize metrics, ensure C:\Users\casut\.android is writable, details: C:\Users\casut\.android\analytics.settings (Erişim engellendi)
+
+> Configure project :AnimeciX
+w: Deprecated Gradle Version
+The used Gradle version (Gradle 8.12) is deprecated and will not be supported in future Kotlin Gradle Plugin releases.
+The minimum supported Gradle version will become Gradle 8.14.4 in Kotlin 2.5.0.
+
+This warning can be suppressed in 'gradle.properties':
+    kotlin.suppressGradlePluginWarnings=DeprecatedGradleVersionWarning
+Solution: Please update the Gradle version to at least Gradle 8.14.4.
+
+
+> Task :AnimeciX:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :AnimeciX:preBuild UP-TO-DATE
+> Task :AnimeciX:preDebugBuild UP-TO-DATE
+> Task :AnimeciX:generateDebugResValues UP-TO-DATE
+> Task :AnimeciX:generateDebugResources UP-TO-DATE
+> Task :AnimeciX:packageDebugResources UP-TO-DATE
+> Task :AnimeciX:parseDebugLocalResources UP-TO-DATE
+> Task :AnimeciX:generateDebugRFile UP-TO-DATE
+> Task :AnimeciX:compileDebugKotlin UP-TO-DATE
+> Task :AnimeciX:compileDex UP-TO-DATE
+> Task :AnimeciX:generateManifest
+
+> Task :AnimeciX:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\AnimeciX\build\AnimeciX.cs3
+
+> Task :BelgeselX:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :BelgeselX:preBuild UP-TO-DATE
+> Task :BelgeselX:preDebugBuild UP-TO-DATE
+> Task :BelgeselX:generateDebugResValues UP-TO-DATE
+> Task :BelgeselX:generateDebugResources UP-TO-DATE
+> Task :BelgeselX:packageDebugResources UP-TO-DATE
+> Task :BelgeselX:parseDebugLocalResources UP-TO-DATE
+> Task :BelgeselX:generateDebugRFile UP-TO-DATE
+> Task :BelgeselX:compileDebugKotlin UP-TO-DATE
+> Task :BelgeselX:compileDex UP-TO-DATE
+> Task :BelgeselX:generateManifest
+
+> Task :BelgeselX:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\BelgeselX\build\BelgeselX.cs3
+
+> Task :CanliTV:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :CanliTV:preBuild UP-TO-DATE
+> Task :CanliTV:preDebugBuild UP-TO-DATE
+> Task :CanliTV:generateDebugResValues UP-TO-DATE
+> Task :CanliTV:generateDebugResources UP-TO-DATE
+> Task :CanliTV:packageDebugResources UP-TO-DATE
+> Task :CanliTV:parseDebugLocalResources UP-TO-DATE
+> Task :CanliTV:generateDebugRFile UP-TO-DATE
+> Task :CanliTV:compileDebugKotlin UP-TO-DATE
+> Task :CanliTV:compileDex UP-TO-DATE
+> Task :CanliTV:generateManifest
+
+> Task :CanliTV:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\CanliTV\build\CanliTV.cs3
+
+> Task :CizgiMax:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :CizgiMax:preBuild UP-TO-DATE
+> Task :CizgiMax:preDebugBuild UP-TO-DATE
+> Task :CizgiMax:generateDebugResValues UP-TO-DATE
+> Task :CizgiMax:generateDebugResources UP-TO-DATE
+> Task :CizgiMax:packageDebugResources UP-TO-DATE
+> Task :CizgiMax:parseDebugLocalResources UP-TO-DATE
+> Task :CizgiMax:generateDebugRFile UP-TO-DATE
+> Task :CizgiMax:compileDebugKotlin UP-TO-DATE
+> Task :CizgiMax:compileDex UP-TO-DATE
+> Task :CizgiMax:generateManifest
+
+> Task :CizgiMax:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\CizgiMax\build\CizgiMax.cs3
+
+> Task :DiziBox:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :DiziBox:preBuild UP-TO-DATE
+> Task :DiziBox:preDebugBuild UP-TO-DATE
+> Task :DiziBox:generateDebugResValues UP-TO-DATE
+> Task :DiziBox:generateDebugResources UP-TO-DATE
+> Task :DiziBox:packageDebugResources UP-TO-DATE
+> Task :DiziBox:parseDebugLocalResources UP-TO-DATE
+> Task :DiziBox:generateDebugRFile UP-TO-DATE
+> Task :DiziBox:compileDebugKotlin UP-TO-DATE
+> Task :DiziBox:compileDex UP-TO-DATE
+> Task :DiziBox:generateManifest UP-TO-DATE
+> Task :DiziBox:make UP-TO-DATE
+> Task :DiziKorea:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :DiziKorea:preBuild UP-TO-DATE
+> Task :DiziKorea:preDebugBuild UP-TO-DATE
+> Task :DiziKorea:generateDebugResValues UP-TO-DATE
+> Task :DiziKorea:generateDebugResources UP-TO-DATE
+> Task :DiziKorea:packageDebugResources UP-TO-DATE
+> Task :DiziKorea:parseDebugLocalResources UP-TO-DATE
+> Task :DiziKorea:generateDebugRFile UP-TO-DATE
+> Task :DiziKorea:compileDebugKotlin UP-TO-DATE
+> Task :DiziKorea:compileDex UP-TO-DATE
+> Task :DiziKorea:generateManifest
+
+> Task :DiziKorea:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\DiziKorea\build\DiziKorea.cs3
+
+> Task :Dizilla:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :Dizilla:preBuild UP-TO-DATE
+> Task :Dizilla:preDebugBuild UP-TO-DATE
+> Task :Dizilla:generateDebugResValues UP-TO-DATE
+> Task :Dizilla:generateDebugResources UP-TO-DATE
+> Task :Dizilla:packageDebugResources UP-TO-DATE
+> Task :Dizilla:parseDebugLocalResources UP-TO-DATE
+> Task :Dizilla:generateDebugRFile UP-TO-DATE
+> Task :Dizilla:compileDebugKotlin UP-TO-DATE
+> Task :Dizilla:compileDex UP-TO-DATE
+> Task :Dizilla:generateManifest
+
+> Task :Dizilla:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\Dizilla\build\Dizilla.cs3
+
+> Task :DiziMom:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :DiziMom:preBuild UP-TO-DATE
+> Task :DiziMom:preDebugBuild UP-TO-DATE
+> Task :DiziMom:generateDebugResValues UP-TO-DATE
+> Task :DiziMom:generateDebugResources UP-TO-DATE
+> Task :DiziMom:packageDebugResources UP-TO-DATE
+> Task :DiziMom:parseDebugLocalResources UP-TO-DATE
+> Task :DiziMom:generateDebugRFile UP-TO-DATE
+> Task :DiziMom:compileDebugKotlin UP-TO-DATE
+> Task :DiziMom:compileDex UP-TO-DATE
+> Task :DiziMom:generateManifest
+
+> Task :DiziMom:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\DiziMom\build\DiziMom.cs3
+
+> Task :DiziPal:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :DiziPal:preBuild UP-TO-DATE
+> Task :DiziPal:preDebugBuild UP-TO-DATE
+> Task :DiziPal:generateDebugResValues UP-TO-DATE
+> Task :DiziPal:generateDebugResources UP-TO-DATE
+> Task :DiziPal:packageDebugResources UP-TO-DATE
+> Task :DiziPal:parseDebugLocalResources UP-TO-DATE
+> Task :DiziPal:generateDebugRFile UP-TO-DATE
+> Task :DiziPal:compileDebugKotlin UP-TO-DATE
+> Task :DiziPal:compileDex UP-TO-DATE
+> Task :DiziPal:generateManifest
+
+> Task :DiziPal:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\DiziPal\build\DiziPal.cs3
+
+> Task :DiziYou:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :DiziYou:preBuild UP-TO-DATE
+> Task :DiziYou:preDebugBuild UP-TO-DATE
+> Task :DiziYou:generateDebugResValues UP-TO-DATE
+> Task :DiziYou:generateDebugResources UP-TO-DATE
+> Task :DiziYou:packageDebugResources UP-TO-DATE
+> Task :DiziYou:parseDebugLocalResources UP-TO-DATE
+> Task :DiziYou:generateDebugRFile UP-TO-DATE
+> Task :DiziYou:compileDebugKotlin UP-TO-DATE
+> Task :DiziYou:compileDex UP-TO-DATE
+> Task :DiziYou:generateManifest
+
+> Task :DiziYou:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\DiziYou\build\DiziYou.cs3
+
+> Task :FilmMakinesi:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :FilmMakinesi:preBuild UP-TO-DATE
+> Task :FilmMakinesi:preDebugBuild UP-TO-DATE
+> Task :FilmMakinesi:generateDebugResValues UP-TO-DATE
+> Task :FilmMakinesi:generateDebugResources UP-TO-DATE
+> Task :FilmMakinesi:packageDebugResources UP-TO-DATE
+> Task :FilmMakinesi:parseDebugLocalResources UP-TO-DATE
+> Task :FilmMakinesi:generateDebugRFile UP-TO-DATE
+> Task :FilmMakinesi:compileDebugKotlin UP-TO-DATE
+> Task :FilmMakinesi:compileDex UP-TO-DATE
+> Task :FilmMakinesi:generateManifest
+
+> Task :FilmMakinesi:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\FilmMakinesi\build\FilmMakinesi.cs3
+
+> Task :FilmModu:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :FilmModu:preBuild UP-TO-DATE
+> Task :FilmModu:preDebugBuild UP-TO-DATE
+> Task :FilmModu:generateDebugResValues UP-TO-DATE
+> Task :FilmModu:generateDebugResources UP-TO-DATE
+> Task :FilmModu:packageDebugResources UP-TO-DATE
+> Task :FilmModu:parseDebugLocalResources UP-TO-DATE
+> Task :FilmModu:generateDebugRFile UP-TO-DATE
+> Task :FilmModu:compileDebugKotlin UP-TO-DATE
+> Task :FilmModu:compileDex UP-TO-DATE
+> Task :FilmModu:generateManifest
+
+> Task :FilmModu:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\FilmModu\build\FilmModu.cs3
+
+> Task :FullHDFilm:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :FullHDFilm:preBuild UP-TO-DATE
+> Task :FullHDFilm:preDebugBuild UP-TO-DATE
+> Task :FullHDFilm:generateDebugResValues UP-TO-DATE
+> Task :FullHDFilm:generateDebugResources UP-TO-DATE
+> Task :FullHDFilm:packageDebugResources UP-TO-DATE
+> Task :FullHDFilm:parseDebugLocalResources UP-TO-DATE
+> Task :FullHDFilm:generateDebugRFile UP-TO-DATE
+> Task :FullHDFilm:compileDebugKotlin UP-TO-DATE
+> Task :FullHDFilm:compileDex UP-TO-DATE
+> Task :FullHDFilm:generateManifest
+
+> Task :FullHDFilm:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\FullHDFilm\build\FullHDFilm.cs3
+
+> Task :FullHDFilmizlesene:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :FullHDFilmizlesene:preBuild UP-TO-DATE
+> Task :FullHDFilmizlesene:preDebugBuild UP-TO-DATE
+> Task :FullHDFilmizlesene:generateDebugResValues UP-TO-DATE
+> Task :FullHDFilmizlesene:generateDebugResources UP-TO-DATE
+> Task :FullHDFilmizlesene:packageDebugResources UP-TO-DATE
+> Task :FullHDFilmizlesene:parseDebugLocalResources UP-TO-DATE
+> Task :FullHDFilmizlesene:generateDebugRFile UP-TO-DATE
+> Task :FullHDFilmizlesene:compileDebugKotlin UP-TO-DATE
+> Task :FullHDFilmizlesene:compileDex UP-TO-DATE
+> Task :FullHDFilmizlesene:generateManifest
+
+> Task :FullHDFilmizlesene:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\FullHDFilmizlesene\build\FullHDFilmizlesene.cs3
+
+> Task :GolgeTV:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :GolgeTV:preBuild UP-TO-DATE
+> Task :GolgeTV:preDebugBuild UP-TO-DATE
+> Task :GolgeTV:generateDebugResValues UP-TO-DATE
+> Task :GolgeTV:generateDebugResources UP-TO-DATE
+> Task :GolgeTV:packageDebugResources UP-TO-DATE
+> Task :GolgeTV:parseDebugLocalResources UP-TO-DATE
+> Task :GolgeTV:generateDebugRFile UP-TO-DATE
+> Task :GolgeTV:compileDebugKotlin UP-TO-DATE
+> Task :GolgeTV:compileDex UP-TO-DATE
+> Task :GolgeTV:generateManifest
+
+> Task :GolgeTV:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\GolgeTV\build\GolgeTV.cs3
+
+> Task :HDFilmCehennemi:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :HDFilmCehennemi:preBuild UP-TO-DATE
+> Task :HDFilmCehennemi:preDebugBuild UP-TO-DATE
+> Task :HDFilmCehennemi:generateDebugResValues UP-TO-DATE
+> Task :HDFilmCehennemi:generateDebugResources UP-TO-DATE
+> Task :HDFilmCehennemi:packageDebugResources UP-TO-DATE
+> Task :HDFilmCehennemi:parseDebugLocalResources UP-TO-DATE
+> Task :HDFilmCehennemi:generateDebugRFile UP-TO-DATE
+> Task :HDFilmCehennemi:compileDebugKotlin UP-TO-DATE
+> Task :HDFilmCehennemi:compileDex UP-TO-DATE
+> Task :HDFilmCehennemi:generateManifest UP-TO-DATE
+> Task :HDFilmCehennemi:make UP-TO-DATE
+> Task :InatBox:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :InatBox:preBuild UP-TO-DATE
+> Task :InatBox:preDebugBuild UP-TO-DATE
+> Task :InatBox:generateDebugResValues UP-TO-DATE
+> Task :InatBox:generateDebugResources UP-TO-DATE
+> Task :InatBox:packageDebugResources UP-TO-DATE
+> Task :InatBox:parseDebugLocalResources UP-TO-DATE
+> Task :InatBox:generateDebugRFile UP-TO-DATE
+> Task :InatBox:compileDebugKotlin UP-TO-DATE
+> Task :InatBox:compileDex UP-TO-DATE
+> Task :InatBox:generateManifest UP-TO-DATE
+> Task :InatBox:make UP-TO-DATE
+> Task :IzleAI:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :IzleAI:preBuild UP-TO-DATE
+> Task :IzleAI:preDebugBuild UP-TO-DATE
+> Task :IzleAI:generateDebugResValues UP-TO-DATE
+> Task :IzleAI:generateDebugResources UP-TO-DATE
+> Task :IzleAI:packageDebugResources UP-TO-DATE
+> Task :IzleAI:parseDebugLocalResources UP-TO-DATE
+> Task :IzleAI:generateDebugRFile UP-TO-DATE
+> Task :IzleAI:compileDebugKotlin UP-TO-DATE
+> Task :IzleAI:compileDex UP-TO-DATE
+> Task :IzleAI:generateManifest
+
+> Task :IzleAI:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\IzleAI\build\IzleAI.cs3
+
+> Task :JetFilmizle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :JetFilmizle:preBuild UP-TO-DATE
+> Task :JetFilmizle:preDebugBuild UP-TO-DATE
+> Task :JetFilmizle:generateDebugResValues UP-TO-DATE
+> Task :JetFilmizle:generateDebugResources UP-TO-DATE
+> Task :JetFilmizle:packageDebugResources UP-TO-DATE
+> Task :JetFilmizle:parseDebugLocalResources UP-TO-DATE
+> Task :JetFilmizle:generateDebugRFile UP-TO-DATE
+> Task :JetFilmizle:compileDebugKotlin UP-TO-DATE
+> Task :JetFilmizle:compileDex UP-TO-DATE
+> Task :JetFilmizle:generateManifest
+
+> Task :JetFilmizle:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\JetFilmizle\build\JetFilmizle.cs3
+
+> Task :KoreanTurk:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :KoreanTurk:preBuild UP-TO-DATE
+> Task :KoreanTurk:preDebugBuild UP-TO-DATE
+> Task :KoreanTurk:generateDebugResValues UP-TO-DATE
+> Task :KoreanTurk:generateDebugResources UP-TO-DATE
+> Task :KoreanTurk:packageDebugResources UP-TO-DATE
+> Task :KoreanTurk:parseDebugLocalResources UP-TO-DATE
+> Task :KoreanTurk:generateDebugRFile UP-TO-DATE
+> Task :KoreanTurk:compileDebugKotlin UP-TO-DATE
+> Task :KoreanTurk:compileDex UP-TO-DATE
+> Task :KoreanTurk:generateManifest
+
+> Task :KoreanTurk:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\KoreanTurk\build\KoreanTurk.cs3
+
+> Task :KultFilmler:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :KultFilmler:preBuild UP-TO-DATE
+> Task :KultFilmler:preDebugBuild UP-TO-DATE
+> Task :KultFilmler:generateDebugResValues UP-TO-DATE
+> Task :KultFilmler:generateDebugResources UP-TO-DATE
+> Task :KultFilmler:packageDebugResources UP-TO-DATE
+> Task :KultFilmler:parseDebugLocalResources UP-TO-DATE
+> Task :KultFilmler:generateDebugRFile UP-TO-DATE
+> Task :KultFilmler:compileDebugKotlin UP-TO-DATE
+> Task :KultFilmler:compileDex UP-TO-DATE
+> Task :KultFilmler:generateManifest
+
+> Task :KultFilmler:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\KultFilmler\build\KultFilmler.cs3
+
+> Task :NetflixMirror:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :NetflixMirror:preBuild UP-TO-DATE
+> Task :NetflixMirror:preDebugBuild UP-TO-DATE
+> Task :NetflixMirror:generateDebugResValues UP-TO-DATE
+> Task :NetflixMirror:generateDebugResources UP-TO-DATE
+> Task :NetflixMirror:packageDebugResources UP-TO-DATE
+> Task :NetflixMirror:parseDebugLocalResources UP-TO-DATE
+> Task :NetflixMirror:generateDebugRFile UP-TO-DATE
+> Task :NetflixMirror:compileDebugKotlin UP-TO-DATE
+> Task :NetflixMirror:compileDex UP-TO-DATE
+> Task :NetflixMirror:generateManifest
+
+> Task :NetflixMirror:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\NetflixMirror\build\NetflixMirror.cs3
+
+> Task :OxAx:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :OxAx:preBuild UP-TO-DATE
+> Task :OxAx:preDebugBuild UP-TO-DATE
+> Task :OxAx:generateDebugResValues UP-TO-DATE
+> Task :OxAx:generateDebugResources UP-TO-DATE
+> Task :OxAx:packageDebugResources UP-TO-DATE
+> Task :OxAx:parseDebugLocalResources UP-TO-DATE
+> Task :OxAx:generateDebugRFile UP-TO-DATE
+> Task :OxAx:compileDebugKotlin UP-TO-DATE
+> Task :OxAx:compileDex UP-TO-DATE
+> Task :OxAx:generateManifest
+
+> Task :OxAx:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\OxAx\build\OxAx.cs3
+
+> Task :RareFilmm:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :RareFilmm:preBuild UP-TO-DATE
+> Task :RareFilmm:preDebugBuild UP-TO-DATE
+> Task :RareFilmm:generateDebugResValues UP-TO-DATE
+> Task :RareFilmm:generateDebugResources UP-TO-DATE
+> Task :RareFilmm:packageDebugResources UP-TO-DATE
+> Task :RareFilmm:parseDebugLocalResources UP-TO-DATE
+> Task :RareFilmm:generateDebugRFile UP-TO-DATE
+> Task :RareFilmm:compileDebugKotlin UP-TO-DATE
+> Task :RareFilmm:compileDex UP-TO-DATE
+> Task :RareFilmm:generateManifest
+
+> Task :RareFilmm:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\RareFilmm\build\RareFilmm.cs3
+
+> Task :RecTV:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :RecTV:preBuild UP-TO-DATE
+> Task :RecTV:preDebugBuild UP-TO-DATE
+> Task :RecTV:generateDebugResValues UP-TO-DATE
+> Task :RecTV:generateDebugResources UP-TO-DATE
+> Task :RecTV:packageDebugResources UP-TO-DATE
+> Task :RecTV:parseDebugLocalResources UP-TO-DATE
+> Task :RecTV:generateDebugRFile UP-TO-DATE
+> Task :RecTV:compileDebugKotlin UP-TO-DATE
+> Task :RecTV:compileDex UP-TO-DATE
+> Task :RecTV:generateManifest
+
+> Task :RecTV:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\RecTV\build\RecTV.cs3
+
+> Task :SetFilmIzle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :SetFilmIzle:preBuild UP-TO-DATE
+> Task :SetFilmIzle:preDebugBuild UP-TO-DATE
+> Task :SetFilmIzle:generateDebugResValues UP-TO-DATE
+> Task :SetFilmIzle:generateDebugResources UP-TO-DATE
+> Task :SetFilmIzle:packageDebugResources UP-TO-DATE
+> Task :SetFilmIzle:parseDebugLocalResources UP-TO-DATE
+> Task :SetFilmIzle:generateDebugRFile UP-TO-DATE
+> Task :SetFilmIzle:compileDebugKotlin UP-TO-DATE
+> Task :SetFilmIzle:compileDex UP-TO-DATE
+> Task :SetFilmIzle:generateManifest
+
+> Task :SetFilmIzle:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\SetFilmIzle\build\SetFilmIzle.cs3
+
+> Task :SezonlukDizi:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :SezonlukDizi:preBuild UP-TO-DATE
+> Task :SezonlukDizi:preDebugBuild UP-TO-DATE
+> Task :SezonlukDizi:generateDebugResValues UP-TO-DATE
+> Task :SezonlukDizi:generateDebugResources UP-TO-DATE
+> Task :SezonlukDizi:packageDebugResources UP-TO-DATE
+> Task :SezonlukDizi:parseDebugLocalResources UP-TO-DATE
+> Task :SezonlukDizi:generateDebugRFile UP-TO-DATE
+> Task :SezonlukDizi:compileDebugKotlin UP-TO-DATE
+> Task :SezonlukDizi:compileDex UP-TO-DATE
+> Task :SezonlukDizi:generateManifest
+
+> Task :SezonlukDizi:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\SezonlukDizi\build\SezonlukDizi.cs3
+
+> Task :SinemaCX:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :SinemaCX:preBuild UP-TO-DATE
+> Task :SinemaCX:preDebugBuild UP-TO-DATE
+> Task :SinemaCX:generateDebugResValues UP-TO-DATE
+> Task :SinemaCX:generateDebugResources UP-TO-DATE
+> Task :SinemaCX:packageDebugResources UP-TO-DATE
+> Task :SinemaCX:parseDebugLocalResources UP-TO-DATE
+> Task :SinemaCX:generateDebugRFile UP-TO-DATE
+> Task :SinemaCX:compileDebugKotlin UP-TO-DATE
+> Task :SinemaCX:compileDex UP-TO-DATE
+> Task :SinemaCX:generateManifest
+
+> Task :SinemaCX:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\SinemaCX\build\SinemaCX.cs3
+
+> Task :SineWix:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :SineWix:preBuild UP-TO-DATE
+> Task :SineWix:preDebugBuild UP-TO-DATE
+> Task :SineWix:generateDebugResValues UP-TO-DATE
+> Task :SineWix:generateDebugResources UP-TO-DATE
+> Task :SineWix:packageDebugResources UP-TO-DATE
+> Task :SineWix:parseDebugLocalResources UP-TO-DATE
+> Task :SineWix:generateDebugRFile UP-TO-DATE
+> Task :SineWix:compileDebugKotlin UP-TO-DATE
+> Task :SineWix:compileDex UP-TO-DATE
+> Task :SineWix:generateManifest
+
+> Task :SineWix:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\SineWix\build\SineWix.cs3
+
+> Task :SuperFilmGeldi:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :SuperFilmGeldi:preBuild UP-TO-DATE
+> Task :SuperFilmGeldi:preDebugBuild UP-TO-DATE
+> Task :SuperFilmGeldi:generateDebugResValues UP-TO-DATE
+> Task :SuperFilmGeldi:generateDebugResources UP-TO-DATE
+> Task :SuperFilmGeldi:packageDebugResources UP-TO-DATE
+> Task :SuperFilmGeldi:parseDebugLocalResources UP-TO-DATE
+> Task :SuperFilmGeldi:generateDebugRFile UP-TO-DATE
+> Task :SuperFilmGeldi:compileDebugKotlin UP-TO-DATE
+> Task :SuperFilmGeldi:compileDex UP-TO-DATE
+> Task :SuperFilmGeldi:generateManifest
+
+> Task :SuperFilmGeldi:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\SuperFilmGeldi\build\SuperFilmGeldi.cs3
+
+> Task :TurkAnime:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :TurkAnime:preBuild UP-TO-DATE
+> Task :TurkAnime:preDebugBuild UP-TO-DATE
+> Task :TurkAnime:generateDebugResValues UP-TO-DATE
+> Task :TurkAnime:generateDebugResources UP-TO-DATE
+> Task :TurkAnime:packageDebugResources UP-TO-DATE
+> Task :TurkAnime:parseDebugLocalResources UP-TO-DATE
+> Task :TurkAnime:generateDebugRFile UP-TO-DATE
+> Task :TurkAnime:compileDebugKotlin UP-TO-DATE
+> Task :TurkAnime:compileDex UP-TO-DATE
+> Task :TurkAnime:generateManifest UP-TO-DATE
+> Task :TurkAnime:make UP-TO-DATE
+> Task :UgurFilm:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :UgurFilm:preBuild UP-TO-DATE
+> Task :UgurFilm:preDebugBuild UP-TO-DATE
+> Task :UgurFilm:generateDebugResValues UP-TO-DATE
+> Task :UgurFilm:generateDebugResources UP-TO-DATE
+> Task :UgurFilm:packageDebugResources UP-TO-DATE
+> Task :UgurFilm:parseDebugLocalResources UP-TO-DATE
+> Task :UgurFilm:generateDebugRFile UP-TO-DATE
+> Task :UgurFilm:compileDebugKotlin UP-TO-DATE
+> Task :UgurFilm:compileDex UP-TO-DATE
+> Task :UgurFilm:generateManifest
+
+> Task :UgurFilm:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\UgurFilm\build\UgurFilm.cs3
+
+> Task :Watch2Movies:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :Watch2Movies:preBuild UP-TO-DATE
+> Task :Watch2Movies:preDebugBuild UP-TO-DATE
+> Task :Watch2Movies:generateDebugResValues UP-TO-DATE
+> Task :Watch2Movies:generateDebugResources UP-TO-DATE
+> Task :Watch2Movies:packageDebugResources UP-TO-DATE
+> Task :Watch2Movies:parseDebugLocalResources UP-TO-DATE
+> Task :Watch2Movies:generateDebugRFile UP-TO-DATE
+> Task :Watch2Movies:compileDebugKotlin UP-TO-DATE
+> Task :Watch2Movies:compileDex UP-TO-DATE
+> Task :Watch2Movies:generateManifest
+
+> Task :Watch2Movies:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\Watch2Movies\build\Watch2Movies.cs3
+
+> Task :WebteIzle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :WebteIzle:preBuild UP-TO-DATE
+> Task :WebteIzle:preDebugBuild UP-TO-DATE
+> Task :WebteIzle:generateDebugResValues UP-TO-DATE
+> Task :WebteIzle:generateDebugResources UP-TO-DATE
+> Task :WebteIzle:packageDebugResources UP-TO-DATE
+> Task :WebteIzle:parseDebugLocalResources UP-TO-DATE
+> Task :WebteIzle:generateDebugRFile UP-TO-DATE
+> Task :WebteIzle:compileDebugKotlin UP-TO-DATE
+> Task :WebteIzle:compileDex UP-TO-DATE
+> Task :WebteIzle:generateManifest UP-TO-DATE
+> Task :WebteIzle:make UP-TO-DATE
+> Task :YouTube:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :YouTube:preBuild UP-TO-DATE
+> Task :YouTube:preDebugBuild UP-TO-DATE
+> Task :YouTube:generateDebugResValues UP-TO-DATE
+> Task :YouTube:generateDebugResources UP-TO-DATE
+> Task :YouTube:packageDebugResources UP-TO-DATE
+> Task :YouTube:parseDebugLocalResources UP-TO-DATE
+> Task :YouTube:generateDebugRFile UP-TO-DATE
+> Task :YouTube:compileDebugKotlin UP-TO-DATE
+> Task :YouTube:compileDex UP-TO-DATE
+> Task :YouTube:generateManifest
+
+> Task :YouTube:make
+Made CloudStream package at E:\deepseek\denememe\kekik-repo\YouTube\build\YouTube.cs3
+
+> Task :AnimeciX:writeCacheEntry
+> Task :BelgeselX:writeCacheEntry
+> Task :CanliTV:writeCacheEntry
+> Task :CizgiMax:writeCacheEntry
+> Task :DiziBox:writeCacheEntry
+> Task :DiziKorea:writeCacheEntry
+> Task :Dizilla:writeCacheEntry
+> Task :DiziMom:writeCacheEntry
+> Task :DiziPal:writeCacheEntry
+> Task :DiziYou:writeCacheEntry
+> Task :FilmMakinesi:writeCacheEntry
+> Task :FilmModu:writeCacheEntry
+> Task :FullHDFilm:writeCacheEntry
+> Task :FullHDFilmizlesene:writeCacheEntry
+> Task :GolgeTV:writeCacheEntry
+> Task :HDFilmCehennemi:writeCacheEntry UP-TO-DATE
+> Task :InatBox:writeCacheEntry UP-TO-DATE
+> Task :IzleAI:writeCacheEntry
+> Task :JetFilmizle:writeCacheEntry
+> Task :KoreanTurk:writeCacheEntry
+> Task :KultFilmler:writeCacheEntry
+> Task :NetflixMirror:writeCacheEntry
+> Task :OxAx:writeCacheEntry
+> Task :RareFilmm:writeCacheEntry
+> Task :RecTV:writeCacheEntry
+> Task :SetFilmIzle:writeCacheEntry
+> Task :SezonlukDizi:writeCacheEntry
+> Task :SinemaCX:writeCacheEntry
+> Task :SineWix:writeCacheEntry
+> Task :SuperFilmGeldi:writeCacheEntry
+> Task :TurkAnime:writeCacheEntry UP-TO-DATE
+> Task :UgurFilm:writeCacheEntry
+> Task :Watch2Movies:writeCacheEntry
+> Task :WebteIzle:writeCacheEntry
+> Task :YouTube:writeCacheEntry
+
+> Task :makePluginsJson
+Created E:\deepseek\denememe\kekik-repo\build\plugins.json
+
+[Incubating] Problems report is available at: file:///E:/deepseek/denememe/kekik-repo/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 30s
+351 actionable tasks: 93 executed, 258 up-to-date
