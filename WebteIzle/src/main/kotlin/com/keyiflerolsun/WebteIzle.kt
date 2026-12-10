@@ -30,6 +30,8 @@ import com.lagradost.cloudstream3.utils.ExtractorLink
 import com.lagradost.cloudstream3.utils.Qualities
 import com.lagradost.cloudstream3.utils.getQualityFromName
 import com.lagradost.cloudstream3.utils.loadExtractor
+import com.lagradost.cloudstream3.utils.newExtractorLink
+import com.lagradost.cloudstream3.utils.INFER_TYPE
 import okhttp3.Interceptor
 import okhttp3.Response
 import org.jsoup.Jsoup
@@ -300,6 +302,32 @@ class WebteIzle : MainAPI() {
 
                 if (iframe != null) {
                     Log.d("WBTI", "iframe » $iframe")
+
+                    // reCAPTCHA/Turnstile kapisi olan kaynaklari atla
+                    if (iframe.contains("reCAPTCHADATA") || iframe.contains("turnstile")) {
+                        continue
+                    }
+
+                    // VidMoly gibi tanidik oynaticilari dogrudan coz (extractor eski kalabiliyor)
+                    if (iframe.contains("vidmoly")) {
+                        val vPage = runCatching {
+                            app.get(iframe, referer = "${mainUrl}/").text
+                        }.getOrNull()
+                        val vLink = vPage?.let {
+                            Regex("""file:\s*"(https?://[^"]+)"""").find(it)?.groupValues?.get(1)
+                                ?: Regex("""(https?://[^"'\s]+\.m3u8[^"'\s]*)""").find(it)?.groupValues?.get(1)
+                        }
+                        if (!vLink.isNullOrBlank()) {
+                            callback.invoke(
+                                newExtractorLink("$dilAd - VidMoly", "$dilAd - VidMoly", vLink, INFER_TYPE) {
+                                    this.referer = "${mainUrl}/"
+                                    this.quality = Qualities.Unknown.value
+                                }
+                            )
+                            continue
+                        }
+                    }
+
                     loadExtractor(iframe, "${mainUrl}/", subtitleCallback) { link ->
                         callback.invoke(
                             ExtractorLink(
