@@ -115,7 +115,42 @@ class WebteIzle : MainAPI() {
             interceptor = interceptor
         ).document
 
-        return document.select("div.golgever").mapNotNull { it.toSearchResult() }
+        val fromFilter = document.select("div.golgever").mapNotNull { it.toSearchResult() }
+        if (fromFilter.isNotEmpty()) return fromFilter
+
+        // /filtre Cloudflare ile kapatildiginda sitenin kendi JSON aramasi
+        return searchAjax(query)
+    }
+
+    private suspend fun searchAjax(query: String): List<SearchResponse> {
+        val body = app.post(
+            "${mainUrl}/ajax/arama.asp",
+            headers = mapOf("X-Requested-With" to "XMLHttpRequest"),
+            data    = mapOf("q" to query)
+        ).text
+
+        val root = runCatching { org.json.JSONObject(body) }.getOrNull() ?: return emptyList()
+        val groups = root.optJSONObject("results") ?: return emptyList()
+        val out = LinkedHashMap<String, SearchResponse>()
+
+        val keys = groups.keys()
+        while (keys.hasNext()) {
+            val group = groups.optJSONObject(keys.next()) ?: continue
+            val arr = group.optJSONArray("results") ?: continue
+            for (i in 0 until arr.length()) {
+                val item = arr.optJSONObject(i) ?: continue
+                val href = item.optString("url").trim()
+                val rawTitle = item.optString("title").trim()
+                if (href.isEmpty() || rawTitle.isEmpty()) continue
+                val title = rawTitle.replace(Regex("""\s*\(\d{4}\)\s*$"""), "").trim()
+                val img = item.optString("image").trim()
+                val res = newMovieSearchResponse(title, fixUrl(href), TvType.Movie) {
+                    this.posterUrl = img.takeIf { it.isNotEmpty() }?.let { fixUrl(it) }
+                }
+                out[res.url] = res
+            }
+        }
+        return out.values.toList()
     }
 
     override suspend fun quickSearch(query: String): List<SearchResponse> = search(query)
@@ -124,7 +159,9 @@ class WebteIzle : MainAPI() {
         val document = app.get(url).document
 
         val title       = document.selectFirst("[property='og:title']")?.attr("content")?.substringBefore(" izle") ?: return null
-        val poster      = fixUrlNull(document.selectFirst("div.card img")?.attr("data-src"))
+        val poster      = fixUrlNull(document.selectFirst("img[data-src*=/i/afis/b/]")?.attr("data-src"))
+            ?: fixUrlNull(document.selectFirst("img[data-src*=/i/afis/]")?.attr("data-src"))
+            ?: fixUrlNull(document.selectFirst("[property='og:image']")?.attr("content"))
         val year        = document.selectXpath("//td[contains(text(), 'Vizyon')]/following-sibling::td").text().trim().split(" ").last().toIntOrNull()
         val description = document.selectFirst("blockquote")?.text()?.trim()
         val tags        = document.selectXpath("//a[@itemgroup='genre']").map { it.text() }
@@ -154,14 +191,12 @@ class WebteIzle : MainAPI() {
         val filmId  = document.selectFirst("button#wip")?.attr("data-id") ?: return false
         Log.d("WBTI", "filmId » $filmId")
 
-        val dilList = mutableListOf<String>()
-        if (document.selectFirst("div.golge a[href*=dublaj]")?.attr("src") != null) {
-            dilList.add("0")
-        }
-
-        if (document.selectFirst("div.golge a[href*=altyazi]")?.attr("src") != null) {
-            dilList.add("1")
-        }
+        // Guncel site: dilleri #dilsec icindeki a[data-dil] elemanlari belirtir
+        val dilList = document.select("#dilsec a[data-dil]")
+            .map { it.attr("data-dil") }
+            .filter { it.isNotEmpty() }
+            .distinct()
+            .ifEmpty { listOf("1", "0") }
 
         dilList.forEach {
             val dilAd = if (it == "0") "Dublaj" else "Altyazı"
