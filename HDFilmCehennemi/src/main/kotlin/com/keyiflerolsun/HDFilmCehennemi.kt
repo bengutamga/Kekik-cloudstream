@@ -83,6 +83,7 @@ class HDFilmCehennemi : MainAPI() {
 
     override suspend fun load(url: String): LoadResponse? {
         val document = app.get(url, interceptor = cloudflareKiller).document
+        Log.d("HDCH", "load » $url | title=${document.title()} | len=${document.html().length}")
 
         val title       = document.selectFirst("h1.section-title")?.text()?.substringBefore(" izle") ?: return null
         val poster      = fixUrlNull(document.select("aside.post-info-poster img.lazyload").lastOrNull()?.attr("data-src"))
